@@ -1,0 +1,106 @@
+
+package com.hexaware;
+
+public class Day2Set2Task1 {
+
+    static int binarySearch(int[] arr, int target, int[] count) {
+        int low = 0;
+        int high = arr.length - 1;
+        count[0] = 0;
+
+        while (low <= high) {
+            int mid = low + (high - low) / 2;
+            count[0]++;
+
+            if (arr[mid] == target) {
+                return mid;
+            } else if (arr[mid] < target) {
+                low = mid + 1;
+            } else {
+                high = mid - 1;
+            }
+        }
+        return -1;
+    }
+
+    static int linearSearch(int[] arr, int target, int[] count) {
+        count[0] = 0;
+
+        for (int i = 0; i < arr.length; i++) {
+            count[0]++;
+
+            if (arr[i] == target) {
+                return i;
+            }
+        }
+        return -1;
+    }
+
+    public static void main(String[] args) {
+
+        int[] transactionIds = new int[100000];
+
+        for (int i = 0; i < transactionIds.length; i++) {
+            transactionIds[i] = 100001 + i * 2;
+        }
+
+        int target = transactionIds[75000];
+        int[] count = new int[1];
+
+        int result = binarySearch(transactionIds, target, count);
+        int binaryCount = count[0];
+
+        System.out.println("BINARY SEARCH");
+        System.out.println("Index: " + result);
+        System.out.println("Comparisons: " + binaryCount);
+
+        int linearResult = linearSearch(transactionIds, target, count);
+        int linearCount = count[0];
+
+        System.out.println("\nLINEAR SEARCH");
+        System.out.println("Index: " + linearResult);
+        System.out.println("Comparisons: " + linearCount);
+
+        int best = Integer.MAX_VALUE;
+        int worst = Integer.MIN_VALUE;
+        int total = 0;
+
+        for (int id : transactionIds) {
+            binarySearch(transactionIds, id, count);
+
+            best = Math.min(best, count[0]);
+            worst = Math.max(worst, count[0]);
+            total += count[0];
+        }
+
+        System.out.println("\nBINARY SEARCH STATISTICS");
+        System.out.println("Best Case: " + best);
+        System.out.println("Average Case: " +
+                (double) total / transactionIds.length);
+        System.out.println("Worst Case: " + worst);
+
+        System.out.println("\nLINEAR SEARCH STATISTICS");
+        System.out.println("Best Case: 1");
+        System.out.println("Average Case: " +
+                (transactionIds.length + 1) / 2.0);
+        System.out.println("Worst Case: " + transactionIds.length);
+    }
+}
+Output:
+BINARY SEARCH
+Index: 75000
+Comparisons: 16
+
+LINEAR SEARCH
+Index: 75000
+Comparisons: 75001
+
+BINARY SEARCH STATISTICS
+Best Case: 1
+Average Case: 15.68946
+Worst Case: 17
+
+LINEAR SEARCH STATISTICS
+Best Case: 1
+Average Case: 50000.5
+Worst Case: 100000
