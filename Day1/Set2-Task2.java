@@ -146,3 +146,9 @@ Transaction ID: 103 | Date: 2026-12-17 10:15:00
 Both algorithms are stable.
 Transactions with the same timestamp
 maintain their original relative order.
+
+
+**EXPLANATION:**
+
+Based on the execution results, both insertion sort and merge sort successfully sorted the 5 transactions in ascending order based on their timestamps. Both algorithms produced the same sorted output, starting with Transaction ID 104 at 08:45:00 and ending with Transaction ID 101 at 10:15:00. Transactions with the same timestamps maintained their original relative order, confirming that both sorting algorithms are stable.
+Insertion sort works by taking one element at a time and inserting it into its correct position, whereas merge sort divides the array into smaller parts, sorts them, and merges them. Insertion sort has a time complexity of O(n²), while merge sort has O(n log n). Merge sort is generally more efficient for large datasets, whereas insertion sort is suitable for small or nearly sorted datasets.
