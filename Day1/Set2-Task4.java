@@ -55,3 +55,8 @@ Queue: [TXN101, TXN102, TXN103, TXN104]
 Next Transaction: TXN101
 Processed Transaction: TXN101
 Queue After Processing: [TXN102, TXN103, TXN104]
+
+**EXPLANATION:**
+
+Based on the execution results, both Stack and Queue operations were performed successfully using four transaction IDs (TXN101, TXN102, TXN103, and TXN104). In the Stack operation, TXN104 was displayed as the top transaction and successfully removed using the pop() method as an undo operation. In the Queue operation, TXN101 was displayed as the next transaction and successfully processed using the poll() method. Both operations updated their respective collections correctly.
+A Stack follows the LIFO (Last In, First Out) principle, where the last inserted transaction is removed first. A Queue follows the FIFO (First In, First Out) principle, where the first inserted transaction is processed first. Stack operations like push(), pop(), and peek(), and Queue operations like add(), poll(), and peek() generally take O(1) time, making them efficient for transaction management.
