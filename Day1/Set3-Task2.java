@@ -225,3 +225,8 @@ Average Case: O(n log n)
 Worst Case: O(n^2)
 Space Complexity: O(log n) average
 
+**EXPLANATION:**
+
+Based on the comparison results, quick sort performed better than selection sort. Selection sort took 12,200 ns, while quick sort took only 7,100 ns. Both algorithms successfully sorted the 8 appointments based on urgency level and arrival time. Appointments with higher priority (lower urgency number) were arranged first, and appointments with the same urgency were arranged according to their arrival time. Both algorithms performed 7 swaps and produced the same sorted output.
+Quick sort is generally faster for large datasets because it selects a pivot element and partitions the array into smaller sections before sorting them recursively. Selection sort repeatedly finds the smallest element and places it in the correct position. Selection sort has a time complexity of O(n²), while quick sort has an average time complexity of O(n log n) and a worst-case complexity of O(n²). Therefore, quick sort is generally more efficient for sorting large appointment datasets.
+
