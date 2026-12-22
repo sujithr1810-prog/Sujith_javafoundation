@@ -117,9 +117,41 @@ public class Day1Set2Task1{
         sc.close();
     }
 }
+
 Output:
 ===== TRANSACTION SEARCH =====
 Total Transactions: 100000
 Transaction IDs: 100001 to 200000
 
-Enter Transaction ID to search: 
+Enter Transaction ID to search: 150000
+
+===== BINARY SEARCH =====
+Transaction Found at Index: 49999
+Comparisons: 1
+
+===== LINEAR SEARCH =====
+Transaction Found at Index: 49999
+Comparisons: 50000
+
+===== COMPARISON ANALYSIS =====
+Binary Search:
+Best Case: 1 comparison
+Average Case: Approximately 15.69 comparisons
+Worst Case: 17 comparisons
+
+Linear Search:
+Best Case: 1 comparison
+Average Case: 50000.5 comparisons
+Worst Case: 100000 comparisons
+
+===== COMPLEXITY ANALYSIS =====
+Binary Search: O(log n)
+Linear Search: O(n)
+Space Complexity: O(1)
+
+
+
+**EXPLANATION:**
+
+Based on the comparison results, binary search performed better than linear search. Binary search found the Transaction ID (150000) at index 49999 using only 1 comparison, while linear search required 50,000 comparisons to find the same transaction. Both search methods successfully returned the same transaction index from the dataset containing 100,000 transaction records.
+Binary search is faster for large, sorted datasets because it eliminates half of the remaining elements in each iteration, whereas linear search checks elements one by one. Binary search has a time complexity of O(log n), while linear search has O(n). Both algorithms use O(1) auxiliary space, making binary search more efficient for searching large transaction datasets.
