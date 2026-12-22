@@ -204,6 +204,9 @@ Binary Search Time: 12800 ns
 Linear Search Complexity: O(n)
 Binary Search Complexity: O(log n)
 
-================================
-       TASK 1 COMPLETED
-================================
+
+**EXPLANATION:**
+
+Based on the comparison results, binary search performed better than linear search. Linear search took 62,900 ns, while binary search took only 12,800 ns. Both searches successfully found the Order ID (1005) and returned the same order details: Customer ID C104 and Amount 150.00.
+Binary search is faster for large, sorted datasets because it eliminates half of the remaining elements in each iteration, whereas linear search checks elements one by one. Linear search has a time complexity of O(n), while binary search has O(log n), making binary search more efficient for large datasets.
+
