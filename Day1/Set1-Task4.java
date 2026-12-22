@@ -261,6 +261,7 @@ Dispatching: 1008
 Stack Push/Pop: O(1)
 Queue Enqueue/Dequeue: O(1)
 
-================================
-       TASK 4 COMPLETED
-================================
+**EXPLANATION:**
+
+Based on the execution results, the Stack and Queue operations were performed successfully. The program loaded 8 orders from the CSV file. The original order amount was 250.00, which was updated to 999.00. Using the Stack's undo operation, the previous amount was successfully restored to 250.00. The Queue operation also successfully dispatched all 8 orders in their insertion order, from Order ID 1001 to 1008.
+A Stack follows the LIFO (Last In, First Out) principle, which is useful for undo operations because the most recent edit is reversed first. A Queue follows the FIFO (First In, First Out) principle, which is useful for processing orders in the order they are received. Both Stack push/pop and Queue enqueue/dequeue operations have a time complexity of O(1), making them efficient for order management.
