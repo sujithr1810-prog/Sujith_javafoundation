@@ -195,3 +195,8 @@ P202 added to recent history.
 
 Enter your choice: 5
 Recently viewed patient: P202
+
+**EXPLANATION:**
+
+Based on the given output, patients P101 and P102 were successfully added to the token queue. When the serve option was selected, P101 was served first because the queue follows the FIFO (First In, First Out) principle. Patients P201 and P202 were added to recent history. When the most recent patient option was selected, P202 was displayed because the stack follows the LIFO (Last In, First Out) principle.
+The program uses a **Queue** to manage walk-in patients and a **Stack** to maintain recently viewed patient history. Both are implemented using arrays. The circular queue uses modulo operation to reuse available spaces efficiently. Enqueue, dequeue, push, and pop operations take O(1) time, while displaying the elements takes O(n) time. The space complexity is O(n) for both data structures.
