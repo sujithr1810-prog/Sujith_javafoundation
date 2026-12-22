@@ -140,8 +140,7 @@ C102|500|2026-12-17T09:11
 Time Complexity: O(n) expected
 Space Complexity: O(n)
 
-================================
-       TASK 3 COMPLETED
-================================
+**EXPLANATION:**
 
-
+Based on the execution results, the duplicate order detection program successfully loaded 8 orders from the CSV file and identified 2 duplicate entries. The duplicates were C101 with an amount of 250 at 09:10 and C102 with an amount of 500 at 09:11. The program identifies duplicates based on the combination of Customer ID, Order Amount, and Order Creation Time (up to the minute).
+A HashSet is used to store previously encountered order details and check for duplicates efficiently. A LinkedHashSet is used to store duplicate entries without repetition while maintaining insertion order. This approach provides an expected time complexity of O(n) and a space complexity of O(n), making it efficient for detecting duplicates in large datasets.
