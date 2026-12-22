@@ -124,3 +124,8 @@ Space Complexity: O(1)
 
 Binary Search is more efficient for sorted patient records.
 
+**EXPLANATION:**
+
+Based on the comparison results, binary search performed better than linear search. Linear search took 10,351,900 ns, while binary search took only 335,500 ns to search 1,000 patient records in a dataset containing 20,000 patients. Both search methods returned the same index (0) for the sample Patient ID (100001), confirming that the patient record was found successfully.
+Binary search is faster for large, sorted datasets because it eliminates half of the remaining elements in each iteration, whereas linear search checks patient records one by one. Linear search has a time complexity of O(n), while binary search has O(log n). Both algorithms use O(1) auxiliary space, making binary search more efficient for handling multiple patient searches in large hospital databases.
+
