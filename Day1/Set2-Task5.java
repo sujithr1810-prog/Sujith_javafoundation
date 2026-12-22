@@ -124,6 +124,11 @@ Output:
 ===== BINARY SEARCH =====
 Transaction ID 106 found at index 5
 
+**EXPLANATION:**
+
+Based on the execution results, the program successfully sorted 10 transaction IDs in ascending order using Merge Sort. The original unsorted transactions were arranged from 101 to 110. After sorting, Binary Search was performed to find Transaction ID 106, which was successfully found at index 5. The program also displayed the time and space complexities of both algorithms.
+Merge Sort divides the array into smaller parts, sorts them individually, and merges them into a sorted array. Binary Search efficiently finds the target transaction by eliminating half of the remaining elements in each iteration. Merge Sort has a time complexity of O(n log n), while Binary Search has O(log n). The overall time complexity is O(n log n), and the space complexity is O(n) due to the temporary arrays used during merging.
+
 ===== COMPLEXITY ANALYSIS =====
 Merge Sort: O(n log n)
 Binary Search: O(log n)
