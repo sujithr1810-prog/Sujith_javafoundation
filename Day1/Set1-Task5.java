@@ -171,6 +171,7 @@ Greedy Complexity: O(amount * coins)
 DP Complexity: O(amount * coins)
 DP Space Complexity: O(amount)
 
-================================
-       TASK 5 COMPLETED
-================================
+**EXPLANATION:**
+
+Based on the comparison results, Dynamic Programming performed better than the Greedy approach for the given example. The program successfully loaded 8 orders from the CSV file. For the amount 6 and coin denominations 4, 3, and 1, the Greedy approach selected [4, 1, 1], requiring 3 coins, whereas Dynamic Programming selected [3, 3], requiring only 2 coins. Therefore, Dynamic Programming provided the optimal solution with the minimum number of coins.
+The Greedy approach selects the largest possible coin at each step without considering future choices, whereas Dynamic Programming checks different combinations to find the minimum number of coins. Both approaches have a time complexity of O(amount × coins), while Dynamic Programming requires O(amount) space to store intermediate results. This makes Dynamic Programming more reliable when the Greedy approach does not produce an optimal solution.
