@@ -95,3 +95,8 @@ Appointment Slot (HH:MM): 09:00
 
 Patient ID: P103
 Appointment Slot (HH:MM): 11:00
+
+**EXPLANATION:**
+
+Based on the given input, 4 appointments were entered. The first appointment for patient P101 at 09:00 was added successfully. The second appointment for P102 at 10:00 was also added successfully. When P101 was entered again for the same 09:00 slot, the program detected a double booking and displayed "Double Booking Detected!". The appointment for P103 at 11:00 was added successfully.
+The program uses a **HashSet** to detect duplicate appointments based on both Patient ID and Appointment Slot. The `equals()` method compares these two values, while `hashCode()` helps the HashSet identify matching entries. HashSet provides O(1) average-time lookup, making the overall average time complexity O(n) for n appointments. The space complexity is O(n).
