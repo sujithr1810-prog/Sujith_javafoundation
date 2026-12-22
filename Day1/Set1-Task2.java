@@ -239,7 +239,8 @@ Top 5 Orders:
 Bubble Sort: O(n^2)
 Merge Sort: O(n log n)
 Built-in Sort: O(n log n) guaranteed
+    
+**EXPLANATION:**
 
-================================
-       TASK 2 COMPLETED
-================================
+Based on the comparison results, bubble sort performed better than merge sort and built-in sort for the given dataset. Bubble sort took 48,000 ns, merge sort took 129,800 ns, while built-in sort took 1,061,500 ns. All three sorting methods arranged the orders in descending order based on the amount. The top 5 orders were displayed successfully, with the highest order amount of 900.00 appearing first.
+Bubble sort performed faster because the dataset contained only 8 orders. However, merge sort is more efficient for large datasets because it divides the list into smaller parts, sorts them, and merges them. Bubble sort has a time complexity of O(n²), whereas merge sort and built-in sort have a time complexity of O(n log n).
