@@ -1,0 +1,28 @@
+Issue Type,Issue ID,Parent,Summary,Description,Priority,Story point estimate
+Epic,1,,Claim Registration,,,
+Epic,2,,Document Upload,,,
+Epic,3,,Claim Tracking,,,
+Epic,4,,Settlement Notifications,,,
+Story,5,1,US-01 View active policies,"As a customer, I want to view my active policies after signing in, so that I can choose the policy to claim on.",Highest,3
+Story,6,1,US-02A Register motor claim,"As a customer, I want to register a motor claim with policy, incident date and description, so that my vehicle damage can be assessed.",Highest,8
+Story,7,1,US-02B Register health claim,"As a customer, I want to register a health claim with hospital name, admission date and bill amount, so that my medical expenses can be assessed.",High,5
+Story,8,1,US-03 Save claim draft,"As a customer, I want to save an incomplete claim as a draft, so that I can finish it later.",High,3
+Story,9,1,US-04 Claim reference number,"As a customer, I want to receive a claim reference number after submitting, so that I have proof of my claim.",Highest,2
+Story,10,2,US-05A Upload document,"As a customer, I want to upload a PDF or JPG document of up to 5 MB and see it listed on my claim, so that the handler can review it.",Highest,5
+Story,11,2,US-05B Replace or delete document,"As a customer, I want to replace or delete a document before review starts, so that I can correct a wrong upload.",High,3
+Story,12,2,US-06 Required document checklist,"As a customer, I want to see a checklist of documents needed for my claim type, so that I do not miss any.",High,2
+Story,13,2,US-07 Upload requested document,"As a customer, I want to upload an extra document requested by the claim handler, so that my claim is not delayed.",High,3
+Story,14,3,US-08 View my claims,"As a customer, I want to view a list of my claims with their current status, so that I know where each one stands.",Highest,3
+Story,15,3,US-09 Claim status timeline,"As a customer, I want to view a dated status timeline for a claim, so that I can follow its progress.",High,5
+Story,16,4,US-10 Approval or rejection alert,"As a customer, I want to be notified when my claim is approved or rejected, so that I know the decision quickly.",Medium,3
+Story,17,4,US-11 View settlement amount,"As a customer, I want to view the settlement amount and deductions, so that I understand what I will be paid.",Medium,3
+Story,18,4,US-12 Payment released alert,"As a customer, I want to be notified when the settlement payment is released, so that I can check my bank account.",Medium,5
+Task,19,,Define DoR and DoD,"Definition of Done:
+1. Code is peer reviewed and merged.
+2. Unit and integration tests pass.
+3. All acceptance criteria, including validation failures, pass.
+4. Story has moved through In Review and been tested.
+5. No critical or high defects remain open.
+6. Customer data and uploaded documents pass security checks.
+7. Build is deployed to the test environment.
+8. Product Owner accepts the story.",High,
