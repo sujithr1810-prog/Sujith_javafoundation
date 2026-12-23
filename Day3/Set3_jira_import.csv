@@ -1,0 +1,19 @@
+Issue Type,Issue ID,Parent,Summary,Description,Priority,Story point estimate
+Epic,1,,Booking,,,
+Epic,2,,Rescheduling and Cancellation,,,
+Epic,3,,Reminders,,,
+Epic,4,,Doctor Schedule Management,,,
+Story,5,4,US11 Set working hours,"As a doctor, I want to set my weekly working hours and slot length, so that patients see only times I am available.",Highest,5
+Story,6,1,US01 Search doctors,"As a patient, I want to search doctors by speciality and branch, so that I can choose the right doctor.",Highest,3
+Story,7,1,US02 View free slots,"As a patient, I want to see a doctor's free slots for a chosen date within 3 seconds, so that I can pick a time.",Highest,5
+Story,8,1,US03 Book appointment,"As a patient, I want to book an available slot, so that my consultation is confirmed.",Highest,8
+Story,9,2,US06 Cancel appointment,"As a patient, I want to cancel a confirmed appointment up to 2 hours before it starts, so that I am not marked as a no-show.",High,3
+Story,10,2,US07 Reopen freed slot,"As a receptionist, I want freed slots to reopen automatically, so that other patients can book them.",High,2
+Story,11,2,US05 Reschedule appointment,"As a patient, I want to move a confirmed appointment to another free slot in one step, so that I keep my old slot until the new one is confirmed.",High,5
+Story,12,3,US09 Send reminders,"As a patient, I want a reminder 24 hours and 2 hours before my appointment, so that I do not miss it.",High,5
+Story,13,3,US08 Booking confirmation,"As a patient, I want a confirmation notification after booking, so that I know it succeeded.",High,2
+Story,14,1,US04 View my appointments,"As a patient, I want to view my upcoming appointments, so that I can keep track of them.",High,2
+Story,15,4,US12 Block leave,"As a doctor, I want to block leave dates, so that patients cannot book them.",Medium,3
+Story,16,4,US13 Daily schedule view,"As a receptionist, I want to view each doctor's daily schedule, so that I can manage arrivals.",Medium,3
+Story,17,4,US14 Unavailability alert,"As a patient, I want a notification when my doctor becomes unavailable for my appointment, so that I can rebook.",Medium,5
+Story,18,3,US10 Choose reminder channel,"As a patient, I want to choose push, SMS or both for reminders, so that I receive them on my preferred channel.",Low,3
