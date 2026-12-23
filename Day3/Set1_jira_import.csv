@@ -1,0 +1,31 @@
+Issue Type,Issue ID,Parent,Summary,Description,Priority,Story point estimate
+Epic,1,,Browse and Search,,,
+Epic,2,,Cart and Checkout,,,
+Epic,3,,Delivery Tracking,,,
+Story,4,1,US01 Browse by category,"As a shopper, I want to browse products by category, so that I can find items quickly.",Highest,3
+Story,5,1,US02 Search products,"As a shopper, I want to search by product name, so that I can go straight to an item.",Highest,5
+Story,6,1,US03 Filter results,"As a shopper, I want to filter results by price and brand, so that I can narrow my choices.",High,3
+Story,7,1,US04 Product details,"As a shopper, I want to view product details, so that I can decide before buying.",High,2
+Story,8,2,US05 Manage cart,"As a shopper, I want to add, change and remove cart items, so that I can control my order.",Highest,5
+Story,9,2,US06 Address and delivery slot,"As a shopper, I want to choose an address and delivery slot, so that groceries arrive when I am home.",Highest,5
+Story,10,2,US07 Online payment,"As a shopper, I want to pay online by card or UPI, so that I can confirm my order without cash.",Highest,8
+Story,11,2,US08 Apply coupon,"As a shopper, I want to apply a coupon, so that I can save money.",Medium,3
+Story,12,3,US09 Order status,"As a customer, I want to see my order status, so that I know its progress.",Highest,5
+Story,13,3,US10 Live driver location,"As a customer, I want to see the driver’s location and arrival time once the order is out, so that I can be ready.",Medium,8
+Story,14,3,US11 Status notifications,"As a customer, I want to get status notifications, so that I need not keep checking.",High,3
+Story,15,3,US12 Share tracking link,"As a customer, I want to share a tracking link, so that family can receive the order.",Lowest,2
+Task,16,,Definition of Ready and Definition of Done,"Definition of Ready
+
+- Written in As a / I want / so that format and passes INVEST
+- Has clear acceptance criteria
+- Has a priority and story point estimate
+- Needed dependencies and designs are available
+- Understood by the team and fits in one sprint
+
+Definition of Done
+
+- All acceptance criteria pass
+- Code reviewed and merged
+- Tests written and passing, no serious bugs open
+- Works on the test environment on mobile and desktop
+- Documentation updated and Product Owner accepts it",,
